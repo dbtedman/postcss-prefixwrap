@@ -37,7 +37,7 @@ jobs:
                   name: "SARIF file"
                   path: "results.sarif"
                   retention-days: 5
-            - uses: "github/codeql-action/upload-sarif@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea"
+            - uses: "github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934"
               with:
                   sarif_file: "results.sarif"
 
@@ -51,7 +51,7 @@ jobs:
 
         steps:
             - uses: "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
-            - uses: "github/codeql-action/init@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea"
+            - uses: "github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934"
               with:
                   languages: "typescript"
             - uses: "pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115"
@@ -62,4 +62,4 @@ jobs:
                   node-version-file: ".nvmrc"
                   cache: "pnpm"
             - run: "make install"
-            - uses: "github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea"
+            - uses: "github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934"
